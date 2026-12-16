@@ -1,0 +1,16 @@
+# <режим> <сущность> <символ> <цвет>
+# режимы: battle (обычный ход), targeting (выбор цели)
+# сущности: player, ally, enemy, wall, empty, status_cell
+# цвета: default, black, red, green, yellow, blue, magenta, cyan, white
+battle player @ green
+battle ally A cyan
+battle enemy E red
+battle wall # white
+battle empty . default
+battle status_cell * yellow
+targeting player @ green
+targeting ally A blue
+targeting enemy X magenta
+targeting wall # black
+targeting empty . default
+targeting status_cell * yellow

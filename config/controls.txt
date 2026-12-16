@@ -1,0 +1,11 @@
+move_up w
+move_down s
+move_left a
+move_right d
+skip x
+ability f
+confirm enter
+cancel c
+save k
+load l
+menu q
